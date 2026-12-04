@@ -9,7 +9,6 @@ class Node:
         self.val=val
         self.next=next
 
-
 class Singly: #new class
     def __init__(self)->None:
         self.head: Optional[Node]= None
